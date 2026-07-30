@@ -3,51 +3,25 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Image Gallery</title>
+<title>Quiz Application</title>
 <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-<h1>Responsive Image Gallery</h1>
+<div class="container">
+    <h1>Quiz Application</h1>
 
-<div class="buttons">
-<button onclick="filterSelection('all')">All</button>
-<button onclick="filterSelection('nature')">Nature</button>
-<button onclick="filterSelection('animals')">Animals</button>
-<button onclick="filterSelection('city')">City</button>
-</div>
+    <div id="timer">Time Left: 15s</div>
 
-<div class="gallery">
+    <h2 id="question"></h2>
 
-<div class="image nature">
-<img src="https://picsum.photos/id/1018/300/200" onclick="openLightbox(this.src)">
-</div>
+    <div id="options"></div>
 
-<div class="image animals">
-<img src="https://tse4.mm.bing.net/th/id/OIP.Uw6dIgYVHljdwgCi-i1M7gHaE8?r=0&pid=Api&P=0&h=180" onclick="openLightbox(this.src)">
-</div>
+    <button id="nextBtn">Next</button>
 
-<div class="image city">
-<img src="https://tse2.mm.bing.net/th/id/OIP.CXMbVLhZpZdluOfxlEsZ3wHaEm?r=0&pid=Api&P=0&h=180" onclick="openLightbox(this.src)">
-</div>
+    <h2 id="score"></h2>
 
-<div class="image nature">
-<img src="https://tse1.mm.bing.net/th/id/OIP.XTdil75iMBQs8D6Ycva_1QHaEI?r=0&pid=Api&P=0&h=180" onclick="openLightbox(this.src)">
-</div>
-
-<div class="image animals">
-<img src="https://tse3.mm.bing.net/th/id/OIP.biQ4HZ6a0su10zN6yLziIQHaE8?r=0&pid=Api&P=0&h=180" onclick="openLightbox(this.src)">
-</div>
-
-<div class="image city">
-<img src="https://tse1.mm.bing.net/th/id/OIP.rjrcSO0xF9uz7tuyT73IUQHaGk?r=0&pid=Api&P=0&h=180" onclick="openLightbox(this.src)">
-</div>
-
-</div>
-
-<div id="lightbox" class="lightbox" onclick="closeLightbox()">
-<img id="lightbox-img">
+    <button id="restartBtn" style="display:none;">Restart Quiz</button>
 </div>
 
 <script src="script.js"></script>
